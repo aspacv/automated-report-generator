@@ -1,0 +1,23 @@
+{
+    "api_keys": {
+        "salesforce": "your_key",
+        "google_analytics": "your_key",
+        "stripe": "your_key"
+    },
+    "email": {
+        "sender": "reports@yourdomain.com",
+        "recipient": "client@example.com"
+    },
+    "schedule": "daily"
+}{
+    "api_keys": {
+        "salesforce": "your_key",
+        "google_analytics": "your_key",
+        "stripe": "your_key"
+    },
+    "email": {
+        "sender": "reports@yourdomain.com",
+        "recipient": "client@example.com"
+    },
+    "schedule": "daily"
+}
